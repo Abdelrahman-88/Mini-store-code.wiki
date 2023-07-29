@@ -14,7 +14,7 @@
 * nanoid
 * nodemailer
 * stripe
-* swagger https://ministore1.herokuapp.com/doc/
+* swagger https://mini-store.up.railway.app/doc/
 
 ### Frontend
 
